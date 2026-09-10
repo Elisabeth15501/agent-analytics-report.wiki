@@ -23,6 +23,11 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 ## 定价与成本
 - ✅ [定价与成本](定价与成本) — pricing.json 五段结构、delisted vs custom_local 边界、display_merge、缓存折扣、自定义模型接入、fetch_pricing 半自动更新
 
+## 使用说明
+- ✅ [FAQ](FAQ) — 48 问：安装/生成/计价/自定义模型/标记合并/数据源隐私/分类异常/排查/档位维度/兼容性
+- ✅ [下载后自动注入自定义模型](下载后自动注入自定义模型) — 下载技能后让 Agent 扫描本机 custom-local 模型并写入 pricing.local.json
+- ✅ [添加自定义模型](添加自定义模型) — 后续新加/补全自定义模型的大白话 Prompt 模板与写入规则
+
 ## 测试与质量
 - ✅ [测试体系详细解说](测试体系详细解说) — L0–L4 分层矩阵、关键测试文件、运行命令、marker 体系
 - ✅ [技术债清单](技术债清单) — 遗留隐患 A–F、Pages 自动部署、交付状态
@@ -52,5 +57,5 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 
 ---
 
-> 以下源文档暂未单独建页（⏳ 规划中）：`references/FAQ.md`（36 问）、`references/on-download-inject.md`、`references/add-custom-models.md`、`.github/copilot-instructions.md`、7月优化方案、overview.md。
+> 以下源文档暂未单独建页（⏳ 规划中）：`.github/copilot-instructions.md`、7月优化方案、overview.md。
 > 样例报告、Allure 测试报告、数据导出 json、临时辅助脚本等归入项目仓库/会话目录存档，不进入本 wiki。
