@@ -9,7 +9,7 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 
 # 文档索引（Documentation Index）
 
-> 标记说明：✅ 已发布 · ⏳ 规划中（待补）
+> 标记说明：✅ 已发布
 > 文档来源：技能目录 `agent-analytics-report`、本对话框产物、office-token-booster 对话框产物（含 agent-usage-report 旧名设计文档）
 
 ## 报告结构与解析
@@ -47,15 +47,10 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 ## 发布与版本
 - ✅ [版本历史](版本历史) — 各版本变更明细（v1.0.0 ~ v1.5.0：P0 修复 / 新特性 / 测试规模）
 - ✅ [发布说明页](发布说明页) — 各版本 GitHub Release 速览与链接（v1.0.0 ~ v1.5.0）
-- ⏳ 发布与 SkillHub 推送流程
 
 ## 关联项目：office-token-booster（姊妹项目）
 - ✅ [产品发展计划时间线_双产品线](产品发展计划时间线_双产品线) — 双产品线（A/B）发展时间线：Now/Next/Later、ADR 7–9、质量门禁、双线北极星
-- ⏳ 定位与竞品分析
-- ⏳ 竞品分析 — 省 Token Skill
-- ⏳ 代码对抗式审查
 
 ---
 
-> 以下源文档暂未单独建页（⏳ 规划中）：`.github/copilot-instructions.md`、7月优化方案、overview.md。
 > 样例报告、Allure 测试报告、数据导出 json、临时辅助脚本等归入项目仓库/会话目录存档，不进入本 wiki。
