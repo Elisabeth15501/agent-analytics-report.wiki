@@ -45,6 +45,7 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 - ⏳ 发布与 SkillHub 推送流程
 
 ## 关联项目：office-token-booster（姊妹项目）
+- ✅ [产品发展计划时间线_双产品线](产品发展计划时间线_双产品线) — 双产品线（A/B）发展时间线：Now/Next/Later、ADR 7–9、质量门禁、双线北极星
 - ⏳ 定位与竞品分析
 - ⏳ 竞品分析 — 省 Token Skill
 - ⏳ 代码对抗式审查
