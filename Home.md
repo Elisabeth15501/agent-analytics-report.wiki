@@ -17,12 +17,10 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 - ✅ [项目分类解析](项目分类解析) — 任务类型判定两步流程、加权评分引擎、11 类规则表、Token 关联
 
 ## 数据源与适配器
-- ⏳ 数据源说明（references/data_sources.md）
-- ⏳ Claude Code 适配器（ADAPTERS.md，多 Agent 数据源 P2-1）
+- ✅ [数据源与适配器](数据源与适配器) — --source 适配器机制、WorkBuddy 默认源、Claude Code 适配器（数据定位/解析/会话派生/计价/限制）、新增 Agent 适配器步骤与验收清单
 
 ## 定价与成本
-- ⏳ 定价库与单价管理（scripts/pricing.json + fetch_pricing 自动更新流程）
-- ⏳ 自定义模型接入（references/add-custom-models.md）
+- ✅ [定价与成本](定价与成本) — pricing.json 结构、delisted/custom_local 边界、display_merge 合并、缓存折扣口径、pricing.local.json 自定义接入、fetch_pricing 半自动更新流程
 
 ## 测试与质量
 - ⏳ 分层测试体系（TESTING.md，pytest + Allure）
