@@ -33,6 +33,7 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 - ✅ [技术债清单](技术债清单) — 遗留隐患 A–F、Pages 自动部署、交付状态
 - ✅ [代码审查结果（1）](代码审查结果（1）) — 对抗式审查：XSS/脏数据/日期（1 P0 + 2 P1 + 1 P2，全修复）
 - ✅ [代码审查结果（2）](代码审查结果（2）) — 工程债综合治理：未命名会话归因 + D1–D14 + Phase 0–4 路线图
+- ✅ [代码优化方案](代码优化方案) — 基于 Clean Code 最小清单的审核结论与分阶段重构路线（Phase 0/1/2，红优先）
 - ✅ [幽灵调用排查报告](幽灵调用排查报告) — Agent workflow span 还原排查：幽灵率 42%→4.7%、回收 ~16.7M Token
 
 ## 设计文档与优化计划
