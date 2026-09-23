@@ -1,15 +1,15 @@
 # 欢迎来到 agent-analytics-report 的 wiki！
 
-这里可以找到 agent-analytics-report（又名 agent-usage-report）相关的开发者内部文档，包括报告结构与解读、代码审查结果、测试与质量、优化方案与版本计划，以及本项目的发布与版本历史。
+这里可以找到 agent-analytics-report（又名 agent-usage-report）相关的开发者内部文档，包括报告结构与解读、代码质量与审查记录、测试体系、优化方案与版本计划，以及本项目的发布与版本历史。
 
 Welcome to the agent-analytics-report wiki!
-Here you can find all developer-facing documents related to agent-analytics-report (a.k.a. agent-usage-report): report structure & analysis, code review results, testing & quality, optimisation plans, and the project's release/version history.
+Here you can find all developer-facing documents related to agent-analytics-report (a.k.a. agent-usage-report): report structure & analysis, code quality & review records, testing & quality, optimisation plans, and the project's release/version history.
 
 ---
 
 # 文档索引（Documentation Index）
 
-> 标记说明：✅ 已发布
+> 标记说明：✅ 已发布 ｜ 🗄️ 已归档（保留作证据链，结论以新页为准）
 > 文档来源：技能目录 `agent-analytics-report`、本对话框产物、office-token-booster 对话框产物（含 agent-usage-report 旧名设计文档）
 
 ## 报告结构与解析
@@ -30,29 +30,37 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 
 ## 测试与质量
 - ✅ [测试体系详细解说](测试体系详细解说) — L0–L4 分层矩阵、关键测试文件、运行命令、marker 体系
-- ✅ [技术债清单](技术债清单) — 遗留隐患 A–G（含 2026-09-22 勘误）、Pages 自动部署、交付状态
-- ✅ [代码审核](代码审核) — Clean Code 最小清单审核（诊断）：A1–A7 / B1–B7，红 5 / 黄 4 / 绿 3
-- ✅ [代码优化方案](代码优化方案) — 重构处方：Phase 0/1/2 落地顺序（红优先、黄顺手、绿保留）
-- ✅ [仓库与wiki优化报告](仓库与wiki优化报告) — oracle 深扫：仓库治理 D1–D5 + wiki W1–W5 + 三批执行方案
-- ✅ [代码审查结果（1）](代码审查结果（1）) — 对抗式审查：XSS/脏数据/日期（1 P0 + 2 P1 + 1 P2，全修复）
-- ✅ [代码审查结果（2）](代码审查结果（2）) — 工程债综合治理：未命名会话归因 + D1–D14 + Phase 0–4 路线图
+- ✅ [代码质量路线](代码质量路线) — **【入口】代码质量主题的唯一编号权威源**：阶段 0/1/2 + 文档地图 + 历史编号映射
+- ✅ [代码审核](代码审核) — 【诊断】Clean Code 最小清单审核：A1–A7 / B1–B7，红 5 / 黄 4 / 绿 3
+- ✅ [代码优化方案](代码优化方案) — 【处方】阶段 0/1/2 的具体改动、落点与验收（红优先、黄顺手、绿保留）
+- ✅ [仓库与wiki优化报告](仓库与wiki优化报告) — 【治理】oracle 深扫：仓库 D1–D5 + wiki W1–W5 + 三批执行方案
+- ✅ [技术债清单](技术债清单) — 【运维】遗留隐患 A–G（含 2026-09-22 勘误）、Pages 自动部署、交付状态
 - ✅ [幽灵调用排查报告](幽灵调用排查报告) — Agent workflow span 还原排查：幽灵率 42%→4.7%、回收 ~16.7M Token
+
+> 历史审查记录已移入文末「归档 · 历史审查」段（结论仍有效，但编号一律以《代码质量路线》为准）。
 
 ## 设计文档与优化计划
 - ✅ [产品定位与范围说明书](产品定位与范围说明书) — 一句话定位、三层模型、北极星、F1–F16、ADR 1–6、集群兼容
-- ✅ [v2规划_F7+F8](v2规划_F7+F8) — v2 实施规划：F7 多Agent导入层 + F8 半自动省token（ADR-5 / ADR-6）
 - ✅ [v2总纲](v2总纲) — v2 产品演进总览：愿景四主轴、时间线、版本路线、架构演进、F1–F16 全景、ADR 1–6
-- ✅ [隐形消费洞察功能规格优化方案](隐形消费洞察功能规格优化方案) — 隐形消费洞察功能规格（Why/用户故事/FR-1~17/指标/竞品/边界/验收）
-- ✅ [Skill优化方案](Skill优化方案) — 基于 7 月真实数据的优化机会 O1–O7（v1.5/v2/v2.5 排期）
-- ✅ [v1.3.0开发计划](v1.3.0开发计划) — 档位维度（快速/均衡/极致）接入设计与风险登记
-- ✅ [v1.4.0开发计划](v1.4.0开发计划) — TRACE 评测整改 P0/P1/P2 闭环（→ v1.5.0）
+- ✅ [v2规划-多Agent导入与半自动省token](v2规划-多Agent导入与半自动省token) — v2 实施规划：F7 多Agent导入层 + F8 半自动省token（ADR-5 / ADR-6）
+- ✅ [功能规格-隐形消费洞察](功能规格-隐形消费洞察) — F4 权威 PRD：Why/用户故事/FR-1~17/指标/竞品/边界/验收
+- ✅ [Skill能力缺口](Skill能力缺口) — 基于 2026-07 真实数据的 Skill 能力缺口 O1–O7（v1.5/v2/v2.5 排期）
+- ✅ [开发计划-v1.3.0](开发计划-v1.3.0) — 档位维度（快速/均衡/极致）接入设计与风险登记
+- ✅ [开发计划-v1.4.0](开发计划-v1.4.0) — TRACE 评测整改 P0/P1/P2 闭环（→ v1.5.0）；v1.5.0 起计划并入 CHANGELOG
 
 ## 发布与版本
 - ✅ [版本历史](版本历史) — 各版本变更明细（v1.0.0 ~ **v1.7.2**，17 个版本；由 repo `CHANGELOG.md` 同步生成）
 - ✅ [发布说明页](发布说明页) — 各版本 GitHub Release 速览与链接（v1.0.0 ~ **v1.7.2**，17 个版本；由 repo `releases.md` 同步生成）
 
 ## 关联项目：office-token-booster（姊妹项目）
-- ✅ [产品发展计划时间线_双产品线](产品发展计划时间线_双产品线) — 双产品线（A/B）发展时间线：Now/Next/Later、ADR 7–9、质量门禁、双线北极星
+- ✅ [产品发展计划时间线-双产品线](产品发展计划时间线-双产品线) — 双产品线（A/B）发展时间线：Now/Next/Later、ADR 7–9、质量门禁、双线北极星
+
+## 归档 · 历史审查
+> 两轮代码审查的历史记录。**结论已修复/闭档**，保留作证据链；其中出现的「Phase 0–4」是历史编号，
+> 与现行「阶段 0/1/2」的映射见 [代码质量路线](代码质量路线)。
+
+- 🗄️ [历史审查 · 对抗式安全与健壮性](历史审查-对抗式安全与健壮性) — 第一轮：XSS / 脏数据 / 非法日期（1 P0 + 2 P1 + 1 P2，全修复）
+- 🗄️ [历史审查 · 2026-09-02 工程债治理](历史审查-2026-09-02-工程债治理) — 第二轮：未命名会话归因 + D1–D14 + 旧 Phase 0–4 路线图
 
 ---
 
