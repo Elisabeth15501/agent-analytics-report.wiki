@@ -105,7 +105,7 @@
 > 而 allure 渲染实现由 2 份收敛为 **1 份**，「两个同职能工具」的出口分裂就此消除。
 > 保留 `gen_report.py` 而非直接改 CI 调用路径，是为了不让流水线承担额外变更风险。
 >
-> **D3-b**（根目录 9 个 md 收进 `docs/`）**未做**，仍为待办。`docs_render.py` 近孤儿状态亦未处理。
+> ✅ **D3-b 已于 2026-09-27 处理**（repo `main`）：根目录游离文档收拢 —— 把 `ADAPTERS.md` / `CHANGELOG.md` / `releases.md` 移入 `docs/`（`README.md` / `SKILL.md` / `LICENSE.md` 按 `test_publish_parity.py` 要求留根，版本门禁继续从 `docs/` 读取两者）。耦合同步更新 4 处：`test_publish_parity.py` 读路径、`wiki_sync_from_repo.py` 源路径、`README.md` 与 `references/FAQ.md` 相对链接（`FAQ.md` 原链接指向 `references/ADAPTERS.md` 已失效，本次一并修为 `../docs/ADAPTERS.md`）。`docs_render.py` 近孤儿状态仍待处理。
 
 ### D4 · 发布完整性
 
@@ -271,7 +271,7 @@
 | 项 | 动作 | 归入 | 状态 |
 |---|---|---|---|
 | **D3-a** 工具去重 | `gen_report.py` 与 `tools/render_allure_html.py` 合并为一个（推荐保留 `tools/` 版，因它更完整且文档已指向它），CI 与文档**同指一处** | 可独立做 | ✅ **已完成** 2026-09-25 |
-| **D3-b** 文档收拢 | 根目录 9 个 md 收进 `docs/`（`README.md`/`SKILL.md`/`LICENSE.md` 必须留在根，见 `test_publish_parity.py:82`） | 可独立做 | ⬜ 待办 |
+| **D3-b** 文档收拢 | 根目录游离文档收进 `docs/`（`README.md`/`SKILL.md`/`LICENSE.md` 必须留在根，见 `test_publish_parity.py`） | 可独立做 | ✅ **已完成** 2026-09-27 |
 | **D4-b** 扩版本守卫 | `test_version_parity` 扩到 **5 处全覆盖**（SKILL.md frontmatter + config + metadata + CHANGELOG + releases） | 高价值，防复发 | ✅ **已完成** 2026-09-25 |
 | **D1/D2/D5** | god module 拆分、孪生函数归一、注释去代号 | 已在《代码优化方案》Phase 1/2 | ⬜ 待办（v1.8.0） |
 
@@ -295,7 +295,7 @@
 | 批 1 | wiki 止血 + tag 对齐 | 无 | ✅ **已完成**（2026-09-23） |
 | 批 2 | wiki 分类重排 | 中（需验链） | ✅ **已完成**（2026-09-24，wiki `ea8cda4`） |
 | 批 3 的 D3-a/D4-b | 工具去重 + 版本守卫扩展 | 低 | ✅ **代码已完成**（2026-09-25，repo `d4a36fa`）→ 随 **v1.7.4** 发版 |
-| 批 3 的 D3-b | 根目录文档收拢 | 低 | **v1.7.4 / v1.8.0** |
+| 批 3 的 D3-b | 根目录文档收拢 | 低 | ✅ **已完成** 2026-09-27（repo `main`，不绑版本号） |
 | 批 3 的 D1/D2 | 结构性重构（god module / 孪生函数） | 中高 | **v1.8.0** |
 
 ---
