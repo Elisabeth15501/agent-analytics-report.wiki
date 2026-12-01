@@ -49,8 +49,10 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 - ✅ [开发计划-v1.4.0](开发计划-v1.4.0) — TRACE 评测整改 P0/P1/P2 闭环（→ v1.5.0）；v1.5.0 起计划并入 CHANGELOG
 
 ## 发布与版本
-- ✅ [版本历史](版本历史) — 各版本变更明细（v1.0.0 ~ **v1.7.2**，17 个版本；由 repo `CHANGELOG.md` 同步生成）
-- ✅ [发布说明页](发布说明页) — 各版本 GitHub Release 速览与链接（v1.0.0 ~ **v1.7.2**，17 个版本；由 repo `releases.md` 同步生成）
+- ✅ [版本历史](版本历史) — 各版本变更明细（v1.0.0 ~ **v1.9.15**；由 repo `CHANGELOG.md` 同步生成）
+- ✅ [发布说明页](发布说明页) — 各版本 GitHub Release 速览与链接（v1.0.0 ~ **v1.9.15**；由 repo `releases.md` 同步生成）
+- ✅ [1.9.x 开发说明](v1.9.x优化总纲) — v1.9.0~v1.9.15 的六条改动主线、扫描器 finding 处置方法论与证据索引
+- 🧪 [1.9.16 在研开发说明](1.9.16在研开发说明) — 架构拆分 / 宿主感知 auto / 口径决策；版本暂定、未发版
 
 ## 关联项目：office-token-booster（姊妹项目）
 - ✅ [产品发展计划时间线-双产品线](产品发展计划时间线-双产品线) — 双产品线（A/B）发展时间线：Now/Next/Later、ADR 7–9、质量门禁、双线北极星
@@ -65,3 +67,6 @@ Here you can find all developer-facing documents related to agent-analytics-repo
 ---
 
 > 样例报告、Allure 测试报告、数据导出 json、临时辅助脚本等归入项目仓库/会话目录存档，不进入本 wiki。
+---
+
+[← 返回首页](Home)

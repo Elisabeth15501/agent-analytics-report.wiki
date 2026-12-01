@@ -381,3 +381,6 @@ python scripts/fetch_pricing.py --file ./new-prices.json --apply   # 自动备�
 安全机制：单价必须是非负数字；与现价偏差超过 5 倍的条目拒绝（确认无误加 `--force`）；`pricing.local.json` 本地覆盖永不被覆盖。
 
 CI 场景用 `--check --stale-days 30`：定价超过 30 天没更新（看 `pricing.json` 的 `_pricing_rules.updated`）就退出码 1，流水线可以据此提醒你更新。
+---
+
+[← 返回首页](Home)
